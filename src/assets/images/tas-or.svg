@@ -1,0 +1,33 @@
+<svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Dégradé pour l'effet métallique -->
+  <defs>
+    <radialGradient id="goldGradient" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#FFD700" />
+      <stop offset="50%" stop-color="#FFCC00" />
+      <stop offset="100%" stop-color="#D4A017" />
+    </radialGradient>
+  </defs>
+
+  <!-- Pièce 1 -->
+  <circle cx="100" cy="120" r="30" fill="url(#goldGradient)" stroke="#D4A017" stroke-width="2" />
+  <text x="100" y="125" font-size="12" text-anchor="middle" fill="#5D4037" font-weight="bold">★</text>
+
+  <!-- Pièce 2 -->
+  <circle cx="150" cy="100" r="30" fill="url(#goldGradient)" stroke="#D4A017" stroke-width="2" />
+  <text x="150" y="105" font-size="12" text-anchor="middle" fill="#5D4037" font-weight="bold">☀</text>
+
+  <!-- Pièce 3 -->
+  <circle cx="130" cy="150" r="30" fill="url(#goldGradient)" stroke="#D4A017" stroke-width="2" />
+  <text x="130" y="155" font-size="12" text-anchor="middle" fill="#5D4037" font-weight="bold">♛</text>
+
+  <!-- Pièce 4 -->
+  <circle cx="120" cy="90" r="30" fill="url(#goldGradient)" stroke="#D4A017" stroke-width="2" />
+  <text x="120" y="95" font-size="12" text-anchor="middle" fill="#5D4037" font-weight="bold">⚡</text>
+
+  <!-- Pièce 5 (partiellement cachée) -->
+  <circle cx="110" cy="140" r="30" fill="url(#goldGradient)" stroke="#D4A017" stroke-width="2" />
+  <text x="110" y="145" font-size="12" text-anchor="middle" fill="#5D4037" font-weight="bold">♞</text>
+
+  <!-- Ombre légère pour le réalisme -->
+  <ellipse cx="120" cy="170" rx="40" ry="10" fill="rgba(0,0,0,0.1)" />
+</svg>

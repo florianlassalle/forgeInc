@@ -1,0 +1,47 @@
+<div class="container">
+      <table>
+    <tr>
+      <th>Or</th>
+      <th>Métal</th>
+      <th>Épées</th>
+    </tr>
+    <tr>
+      <td>{{ ressourcesService.ressources().or }}</td>
+      <td>{{ ressourcesService.ressources().metal }}</td>
+      <td>{{ ressourcesService.ressources().epees }}</td>
+    </tr>
+  </table>
+  
+</div>
+
+    <div class="menu">
+  <button (click)="onClickForgerEpee()">Forger une épée</button>
+    @if (apprentices > 0) {
+      <span >Apprentis: {{ apprentices }}</span>
+    }
+    <button (click)="recruitApprentice()">Recruter un apprenti (Prix: {{ apprenticeCost }})</button>
+<span>Prix du métal: {{ metalPrice() }}</span>
+
+  <button (click)="acheterMetal()">Acheter métal (x10)</button>
+    @if (respAchatMetal > 0) {
+      <span >Nbr de responsables de l'achat du métal : {{ respAchatMetal }}</span>
+    }
+<button (click)="recruterResponsableMetal()">Recruter un responsable d'achat de métal (Prix: {{ respAchatMetalCost }})</button>
+  <button (click)="vendreEpee()">Vendre une épée (Prix: {{ epeePrice() }})</button>
+    @if (respVenteEpees > 0) {
+      <span >Nbr de responsables de la vente d'epees : {{ respVenteEpees }}</span>
+    }
+   <button (click)="recruterResponsableVenteEpees()">Recruter un responsable de la vente des épées (Prix: {{ respVenteEpeesCost }})</button>
+
+       @if (respVenteEpees > 0) {
+      <span >Nbr de marchands : {{ marchand }}</span>
+    }
+   <button (click)="recruterMarchand()">Recruter un marchand (+10 épées vendues à la fois) (Prix: {{ marchandCost }})</button>
+
+    <div class="content">
+        <img src="assets/images/forge-general.jpg" alt="Forge" />
+        <h1 style="font-family: 'Cinzel', serif;">Monde Fantastique</h1>
+        <p>Bienvenue dans le jeu de gestion ! Explorez la carte, gérez vos ressources et découvrez de nouvelles aventures.</p>
+        <!-- Espace du contenu principal du jeu -->
+    </div>
+

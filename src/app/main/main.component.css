@@ -1,0 +1,98 @@
+:host {
+  display: block;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: url('/assets/images/forge-general.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+.container {
+  display: flex;
+  flex: 1;
+}
+
+.menu {
+  flex: 1;
+  max-width: 33%;
+  background-color: rgba(255, 255, 255, 0.8);
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.menu button {
+  font-family: 'Cinzel', serif;
+  background-color: #a67c52;
+  border: none;
+  color: white;
+  padding: 15px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: transform 0.3s, background-color 0.3s;
+  border-radius: 8px;
+}
+
+.menu button:hover {
+  transform: scale(1.05);
+  background-color: #8c5b3c;
+}
+
+.content {
+  flex: 2;
+  max-width: 66%;
+  background: rgba(250, 250, 255, 0.8);
+  padding: 20px;
+  background-image: linear-gradient(to bottom right, #ffeecc, #ffffff);
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .menu,
+  .content {
+    max-width: 100%;
+  }
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  background: rgba(255, 255, 255, 0.8);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 15px;
+  text-align: left;
+  font-family: 'Cinzel', serif;
+  background-color: rgba(255, 255, 255, 0.7);
+}
+
+th {
+  background-color: #a67c52;
+  color: white;
+  font-weight: bold;
+}
+
+tr:nth-child(even) {
+  background-color: rgba(245, 245, 245, 0.8);
+}
+
+tr:hover {
+  background-color: rgba(230, 230, 250, 0.8);
+}
